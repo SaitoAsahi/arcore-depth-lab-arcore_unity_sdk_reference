@@ -1,0 +1,16 @@
+﻿<Properties StartupConfiguration="{5CA74E82-8E53-D55A-C050-B84E886AFE83}|">
+  <MonoDevelop.Ide.Workbench ActiveDocument="Assets/ARRealismDemos/Collider/Scripts/GameManager.cs">
+    <Files>
+      <File FileName="Assets/ARRealismDemos/Collider/Scripts/PlayerHPBar.cs" Line="79" Column="1" />
+      <File FileName="Assets/ARRealismDemos/Common/Scripts/DepthSource.cs" />
+      <File FileName="Assets/ARRealismDemos/Collider/Scripts/GameManager.cs" Line="118" Column="23" />
+    </Files>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.ItemProperties.Assembly-CSharp PreferredExecutionTarget="98796f18-9230-42dc-a473-67d5c770aaf7" />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MultiItemStartupConfigurations />
+</Properties>
